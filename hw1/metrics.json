@@ -1,0 +1,60 @@
+{
+  "mode": "notebook-free-gpu",
+  "idea": "Серия из 10 новогодних открыток с одним персонажем — маленьким рыжим лисёнком в зелёном шарфе. Хочу отправить друзьям персональные открытки, а позже масштабировать идею на ДЗ 3.",
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "params": {
+    "width": 512,
+    "height": 512,
+    "steps": 20,
+    "guidance": 4.5,
+    "seed": 7
+  },
+  "gpu": "Tesla T4",
+  "peak_vram_gb": 13.31,
+  "torch": "2.14.1+cu130",
+  "diffusers": "0.42.1",
+  "startup_s": 5.39,
+  "startup_note": "pip install only; Colab VM attach time not measured",
+  "load_s": 106.26,
+  "latency_s": [
+    12.326,
+    11.885,
+    12.226,
+    12.653,
+    13.163,
+    13.425,
+    13.015,
+    12.731,
+    12.596,
+    12.592
+  ],
+  "median_s": 12.625,
+  "price_per_hour_usd": 0.42,
+  "price_source": "Colab Enterprise NVIDIA T4 list price, read 2026-11-28 (actual run was free)",
+  "api_price_usd": 0.000262144,
+  "api_source": "fal.ai fal-ai/sana, $0.001/MP, read 2026-11-28",
+  "cost": {
+    "marginal_compute_usd": 0.0014728598479583392,
+    "fixed_run_usd": 0.013025616717338562,
+    "projected_compute_usd_per_asset": {
+      "1": 0.014498476565296901,
+      "10": 0.0027754215196921957,
+      "100": 0.0016031160151317248,
+      "1000": 0.0014858854646756777
+    },
+    "breakeven_assets": 0
+  },
+  "prompts": [
+    "a small red fox cub wearing a knitted green scarf, decorating a Christmas tree in a snowy forest, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, sledding down a snowy hill, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, drinking hot cocoa by a fireplace, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, building a snowman with a carrot nose, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, wrapping a gift with a red ribbon, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, watching fireworks over a winter village, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, ice skating on a frozen lake, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, baking gingerbread cookies in a kitchen, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, looking at falling snowflakes at night, cozy children's book illustration, soft watercolor, warm light, high detail",
+    "a small red fox cub wearing a knitted green scarf, sleeping under a blanket next to a glowing lantern, cozy children's book illustration, soft watercolor, warm light, high detail"
+  ]
+}
