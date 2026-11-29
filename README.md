@@ -8,3 +8,5 @@ My homework and capstone for the free course [Production AI Agents for Generativ
 | 2. Multi-agent media workflows | hw2 | — |
 | 3. Batch media generation at scale | hw3 | — |
 | 4. Evaluation, observability and production | capstone | — |
+
+Capstone: **Retention Creative Factory** — personalized season recaps, progress nudges and win-back creatives from player stats. [Proposal](capstone/PROPOSAL.md).
